@@ -1,0 +1,4 @@
+"..\bin\STARTUP.obj",
+"..\bin\main.obj" 
+TO "..\bin\Led_Toggle" 
+PRINT(".\Listings\Led_Toggle.m51") CODE( 0X0000-0X0FFF )
